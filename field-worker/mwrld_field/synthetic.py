@@ -146,7 +146,7 @@ def write_capture(folder: Path, facade: Facade, camera: Camera, surface_id: str,
                   kind: str = "overview", corners: bool = True, corner_noise_px: float = 0.0, depth: bool = False,
                   obstruction_uv: list[tuple[float, float]] | None = None, annotations_uv: list[dict] | None = None,
                   measurement_uv: tuple[tuple[float, float], tuple[float, float]] | None = None,
-                  exif_orientation: int = 1, seed: int = 0) -> Path:
+                  exif_orientation: int = 1, seed: int = 0, place: dict | None = None) -> Path:
     """Render and save one capture exactly as the app writes it (native pixel grid)."""
     rng = np.random.default_rng(seed)
     folder.mkdir(parents=True, exist_ok=True)
@@ -155,6 +155,10 @@ def write_capture(folder: Path, facade: Facade, camera: Camera, surface_id: str,
         poly = camera.project(np.array([[u, v, 0.4] for u, v in obstruction_uv]))
         cv2.fillPoly(image, [np.round(poly).astype(np.int32)], (40, 110, 50))
     cv2.imwrite(str(folder / "image.jpg"), image, [cv2.IMWRITE_JPEG_QUALITY, 92])
+    location = None
+    if place:  # {"surface": registry surface, "georeference": registry georeference, "accuracyM": ...}
+        location = _location_for(camera, place)
+        _embed_gps(folder / "image.jpg", location)
     data = (folder / "image.jpg").read_bytes()
     k, rot, c = camera.matrices()
     w, h = camera.size
@@ -173,6 +177,8 @@ def write_capture(folder: Path, facade: Facade, camera: Camera, surface_id: str,
         "alignment": {}, "annotations": [], "measurements": [],
         "synthetic": True,
     }
+    if location:
+        capture["location"] = location
     if corners:
         labels_uv = {"top-left": (0, facade.height_m), "top-right": (facade.width_m, facade.height_m),
                      "bottom-right": (facade.width_m, 0), "bottom-left": (0, 0)}
@@ -204,6 +210,38 @@ def write_capture(folder: Path, facade: Facade, camera: Camera, surface_id: str,
                             "encoding": "float32-le row-major", "units": "m", "source": "synthetic ray-traced", "pixelGrid": "native-sensor (scaled)"}
     (folder / "capture.json").write_text(json.dumps(capture, indent=2))
     return folder
+
+
+def _location_for(camera: "Camera", place: dict) -> dict:
+    """GPS fix at the camera's true position (S frame -> campus -> WGS84)."""
+    surface, geo = place["surface"], place["georeference"]
+    u, v, n = camera.position
+    f = surface["frame"]
+    x = f["origin"][0] + u * f["uAxis"][0] + n * f["normal"][0]
+    y = f["origin"][1] + u * f["uAxis"][1] + n * f["normal"][1]
+    lon = geo["originLongitude"] + x * geo["longitudePerMeter"]
+    lat = geo["originLatitude"] + y * geo["latitudePerMeter"]
+    target = np.subtract(camera.target, camera.position)
+    world_dir = target[0] * np.array(f["uAxis"][:2]) + target[2] * np.array(f["normal"][:2])  # horizontal look direction
+    heading = (np.degrees(np.arctan2(world_dir[0], world_dir[1])) + 360) % 360
+    return {"latitude": lat, "longitude": lon, "horizontalAccuracyM": place.get("accuracyM", 4.0),
+            "fixTimestamp": "2026-11-26T12:00:00Z", "fixAgeS": 0.3, "trueHeadingDeg": float(heading),
+            "headingReference": "synthetic camera look direction", "interfaceOrientation": "portrait",
+            "precise": True, "source": "synthetic"}
+
+
+def _embed_gps(path: Path, location: dict) -> None:
+    """Write standard EXIF GPS tags into the JPEG, as the phone does."""
+    from PIL import Image
+    with Image.open(path) as img:
+        img.load()
+        exif = img.getexif()
+        gps = exif.get_ifd(0x8825)
+        lat, lon = location["latitude"], location["longitude"]
+        gps.update({1: "N" if lat >= 0 else "S", 2: (abs(lat), 0.0, 0.0), 3: "E" if lon >= 0 else "W", 4: (abs(lon), 0.0, 0.0),
+                    31: float(location["horizontalAccuracyM"]), 16: "T", 17: float(location["trueHeadingDeg"])})
+        exif[0x8825] = gps
+        img.save(path, quality=92, exif=exif)
 
 
 def measure_fiducials(texture: np.ndarray, facade: Facade, ppm: float, search_m: float = 0.12) -> list[float]:

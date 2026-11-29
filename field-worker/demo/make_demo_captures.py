@@ -21,7 +21,9 @@ def main(out: Path) -> None:
     surface = next(s for s in registry["surfaces"] if s["surfaceId"] == SURFACE_ID)
     w, h = surface["widthM"], surface["heightM"]
     facade = make_facade(w, h)
-    common = dict(surface_id=SURFACE_ID, building_id=registry["buildingId"], session_id="(set on upload)")
+    # every demo photo records where it was taken (capture.json + EXIF GPS), like the phone does
+    place = {"surface": surface, "georeference": registry["frame"]["georeference"], "accuracyM": 4.0}
+    common = dict(surface_id=SURFACE_ID, building_id=registry["buildingId"], session_id="(set on upload)", place=place)
     write_capture(out / "01-overview", facade, Camera((w / 2, h / 2, 21.0), (w / 2, h / 2, 0)), corner_noise_px=3.0,
                   measurement_uv=((facade.recess_boxes[0][0], 1.2), (facade.recess_boxes[4][2], 1.2)), seed=11, **common)
     write_capture(out / "02-oblique-left", facade, Camera((2.0, 5.0, 12.0), (7.0, 6.0, 0)), kind="detail", corners=False, seed=12, **common)

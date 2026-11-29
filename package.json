@@ -48,7 +48,11 @@
     "reference:open:test": "node scripts/reference-tools/generate-open-reference-candidates.mjs --limit 10",
     "reference:open:dartmouth-hall": "node scripts/reference-tools/generate-open-reference-candidates.mjs --only \"Dartmouth Hall\"",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "field:test": "node --test --no-warnings lib/field/*.test.ts && cd field-worker && python3 -m pytest -q",
+    "field:token": "node --no-warnings scripts/field/issue-token.ts",
+    "field:registry": "/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup public/models/dartmouth-energy-twin/dartmouth-energy-twin.blend --python scripts/blender/blender-build-surface-registry.py --",
+    "field:worker": "field-worker/scripts/run-worker.sh"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.127.0",

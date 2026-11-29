@@ -21,3 +21,4 @@ public/models/dartmouth-energy-twin/renders/parts-manifest.partial.json
 # field-capture local store (dev/demo): tokens hashes, photos, results
 .field-data/
 field-worker/.worker-data/
+field-worker/.env

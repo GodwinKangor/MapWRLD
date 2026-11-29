@@ -179,7 +179,8 @@ class Worker:
 
             out_dir = job_dir / "result"
             t = time.perf_counter()
-            result = run_surface_job(SurfaceJob(surface, capture_dirs, out_dir, review=claim.get("review"), progress=progress))
+            result = run_surface_job(SurfaceJob(surface, capture_dirs, out_dir, review=claim.get("review"),
+                                                georeference=claim.get("georeference"), progress=progress))
             self.metrics["processS"] = round(time.perf_counter() - t, 3)
             if result.summary["sources"] == 0:
                 raise ValueError("no capture could be aligned: " + "; ".join(r["reason"] for r in result.rejected)[:800])
@@ -194,6 +195,8 @@ class Worker:
                            str(ROOT / "scripts" / "blender" / "blender-apply-facade-texture.py"), "--",
                            "--registry", str(registry), "--surface-id", surface["surfaceId"], "--result-dir", str(out_dir),
                            "--out-blend", str(self.out_blend), "--preview", str(preview), "--job-id", job["id"]]
+                if self.blend_file.resolve() == self.out_blend.resolve():
+                    command.append("--in-place")  # the accumulated facades file is the worker's own output, never the source model
                 done = subprocess.run(command, capture_output=True, text=True, timeout=900)
                 report = next((json.loads(line.split(" ", 1)[1]) for line in done.stdout.splitlines() if line.startswith("FACADE_REPORT ")), None)
                 if done.returncode != 0 or report is None:

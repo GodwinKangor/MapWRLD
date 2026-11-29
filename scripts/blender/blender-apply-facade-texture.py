@@ -215,8 +215,12 @@ def main():
     plane["mwrld_uv_convention"] = "UV(0,0)=bottom-left seen from outside (u=0,v=0); UV(1,1)=top-right; 1 UV unit = widthM x heightM"
     plane["mwrld_texture_scale"] = json.dumps({"widthM": surface["widthM"], "heightM": surface["heightM"],
                                                "pixelsPerMeter": provenance.get("texture", {}).get("pixelsPerMeter")})
-    plane["mwrld_sources"] = json.dumps([{"captureId": s["captureId"], "imageSha256": s["imageSha256"], "alignment": s["alignment"]["method"]}
-                                         for s in provenance.get("sources", [])])
+    where = {c["captureId"]: c for c in provenance.get("captureLocations", [])}
+    plane["mwrld_sources"] = json.dumps([{
+        "captureId": s["captureId"], "imageSha256": s["imageSha256"], "alignment": s["alignment"]["method"],
+        # where each photo was taken (WGS84 + campus metres), when the phone recorded it
+        "location": {k: where.get(s["captureId"], {}).get(k) for k in ("latitude", "longitude", "horizontalAccuracyM", "campusXY", "status")},
+    } for s in provenance.get("sources", [])])
     plane["mwrld_coverage_percent"] = json.dumps(coverage.get("percent", {}))
     plane["mwrld_offset_m"] = OFFSET_M
 

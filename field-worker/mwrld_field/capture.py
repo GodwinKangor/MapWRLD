@@ -87,6 +87,11 @@ class Capture:
     def depth(self) -> dict | None:
         return self.raw.get("depth")
 
+    @property
+    def location(self) -> dict | None:
+        """Where the photo was taken (WGS84 degrees + Core Location accuracy), or None."""
+        return self.raw.get("location")
+
     def read_image(self) -> np.ndarray:
         image = cv2.imread(str(self.image_path), cv2.IMREAD_COLOR | cv2.IMREAD_IGNORE_ORIENTATION)
         if image is None:
@@ -180,6 +185,15 @@ def load_capture(folder: Path, verify_hash: bool = True) -> Capture:
         measurements.append(Measurement(item.get("id", ""), item.get("surfaceId", surface_ids[0] if surface_ids else ""),
                                         value, sigma, endpoints, item.get("method", "unspecified")))
 
+    location = raw.get("location")
+    if location is not None:
+        try:
+            lat, lon, acc = float(location["latitude"]), float(location["longitude"]), float(location["horizontalAccuracyM"])
+            if not (-90 <= lat <= 90 and -180 <= lon <= 180 and acc >= 0):
+                problems.append("location out of range")
+        except (KeyError, TypeError, ValueError):
+            problems.append("location needs latitude, longitude, horizontalAccuracyM")
+
     depth = raw.get("depth")
     if depth:
         depth_path = folder / depth.get("file", "")
@@ -193,6 +207,34 @@ def load_capture(folder: Path, verify_hash: bool = True) -> Capture:
         raise CaptureError(f"{folder.name}: " + "; ".join(problems))
     return Capture(folder, raw, raw["captureId"], raw["sessionId"], raw["buildingId"], surface_ids, raw["kind"],
                    image_path, width, height, sha, control_points, annotations, measurements)
+
+
+def read_exif_gps(path: Path) -> dict | None:
+    """GPS position stored in the image file's own EXIF tags (decimal degrees), or None."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return None
+    try:
+        with Image.open(path) as img:
+            gps = img.getexif().get_ifd(0x8825)  # GPSInfo IFD
+    except Exception:
+        return None
+    if not gps or 2 not in gps or 4 not in gps:
+        return None
+
+    def degrees(dms) -> float:
+        d, m, s = (float(v) for v in dms) if isinstance(dms, (tuple, list)) else (float(dms), 0.0, 0.0)
+        return d + m / 60 + s / 3600
+
+    lat = degrees(gps[2]) * (-1 if gps.get(1) == "S" else 1)
+    lon = degrees(gps[4]) * (-1 if gps.get(3) == "W" else 1)
+    out = {"latitude": lat, "longitude": lon}
+    if 31 in gps:
+        out["horizontalErrorM"] = float(gps[31])
+    if 17 in gps:
+        out["imgDirectionDeg"] = float(gps[17])
+    return out
 
 
 def read_depth(capture: Capture) -> tuple[np.ndarray, np.ndarray | None] | None:

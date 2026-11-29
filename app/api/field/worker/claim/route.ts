@@ -2,7 +2,7 @@
 // 204 = nothing queued. Otherwise: the job, its lease token, the surface definition, and
 // signed download URLs for every capture file.
 import { randomBytes } from "node:crypto";
-import { authWorker, backend, json, problem, registrySurface } from "@/lib/field/server";
+import { authWorker, backend, json, problem, registrySurface, surfaceRegistry } from "@/lib/field/server";
 
 export const dynamic = "force-dynamic";
 
@@ -27,5 +27,7 @@ export async function POST(request: Request) {
       files: await Promise.all(c.files.map(async (f) => ({ name: f.name, sha256: f.sha256, bytes: f.bytes, url: await blobs.signDownload(f.storagePath, now) }))),
     }))),
     review: (await repo.surfaceStatus(job.buildingId, job.surfaceId)).surface?.review ?? null,
+    // lets the worker place each photo's GPS position on campus and relative to the wall
+    georeference: ((await surfaceRegistry(job.buildingId))?.frame as { georeference?: unknown } | undefined)?.georeference ?? null,
   });
 }

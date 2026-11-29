@@ -20,9 +20,9 @@ import cv2
 import numpy as np
 
 from . import __version__
-from .capture import Capture, CaptureError, load_capture, read_depth
+from .capture import Capture, CaptureError, load_capture, read_depth, read_exif_gps
 from .compose import LABEL_NAMES, SourceLayer, composite, coverage_preview, project_source
-from .geometry import surface_to_texture, texture_to_surface
+from .geometry import Georeference, surface_to_texture, texture_to_surface
 from .rectify import Alignment, feature_alignment, manual_alignment
 from .relief import FLUSH_THRESHOLD_M, depth_relief, feature_relief, relief_grid
 from .undistort import undistort_image, undistort_points, usable_calibration
@@ -58,6 +58,7 @@ class SurfaceJob:
     out_dir: Path
     pixels_per_meter: float | None = None
     review: dict | None = None
+    georeference: dict | None = None   # registry frame.georeference: needed to place GPS positions on campus
     progress: Progress = lambda stage, fraction, message: None
 
 
@@ -303,6 +304,7 @@ def run_surface_job(job: SurfaceJob) -> JobResult:
             "alignment": layer.alignment.as_dict(), "stats": layer.stats,
         } for i, layer in enumerate(layers)],
         "rejected": rejected, "measurementChecks": measurement_checks, "timingsS": timings,
+        "captureLocations": [_capture_location(p.capture, surface, job.georeference) for p in prepared.values()],
         "consistency": _pairwise_consistency(layers, ppm),
         "cornerConsensus": consensus,
         "planarAssumption": "Each source is mapped with one plane homography; depth relief and source disagreement show where it fails.",
@@ -312,6 +314,60 @@ def run_surface_job(job: SurfaceJob) -> JobResult:
     stage("export", 1.0, "done")
     return JobResult(out, coverage, files, rejected, timings,
                      {"sources": len(layers), "measurementChecks": measurement_checks, "consistency": provenance["consistency"]})
+
+
+# A camera more than this far from its wall (beyond GPS error) is probably tagged to the wrong surface.
+FAR_FROM_WALL_M = 150.0
+
+
+def _capture_location(capture: Capture, surface: dict, georeference: dict | None) -> dict:
+    """Where the photo was taken, in every frame we have, with a plausibility check.
+
+    GPS near buildings is typically off by several metres (Core Location reports its own estimate);
+    this places and sanity-checks the capture spot. It is not used to align the photo.
+    """
+    entry: dict = {"captureId": capture.capture_id}
+    location = capture.location
+    exif = read_exif_gps(capture.image_path)
+    entry["exifGps"] = exif
+    if not location:
+        entry["status"] = "no-location" if not exif else "exif-only"
+        return entry
+    lat, lon, acc = location["latitude"], location["longitude"], location["horizontalAccuracyM"]
+    entry.update({"latitude": lat, "longitude": lon, "horizontalAccuracyM": acc,
+                  "trueHeadingDeg": location.get("trueHeadingDeg"), "fixAgeS": location.get("fixAgeS"),
+                  "precise": location.get("precise")})
+    if exif:
+        # ~1e-6 degrees is about 0.1 m: the file's tags and capture.json must agree
+        entry["exifMatchesCaptureJson"] = abs(exif["latitude"] - lat) < 2e-6 and abs(exif["longitude"] - lon) < 2e-6
+    if not georeference or "frame" not in surface:
+        entry["status"] = "recorded"
+        return entry
+    geo = Georeference(georeference["originLongitude"], georeference["originLatitude"],
+                       georeference["longitudePerMeter"], georeference["latitudePerMeter"])
+    x, y = geo.to_campus(lon, lat)
+    f = surface["frame"]
+    dx, dy = x - f["origin"][0], y - f["origin"][1]
+    u = dx * f["uAxis"][0] + dy * f["uAxis"][1]
+    n = dx * f["normal"][0] + dy * f["normal"][1]
+    along = min(max(u, 0.0), surface["widthM"])
+    distance = float(np.hypot(u - along, n))
+    entry.update({"campusXY": [round(x, 2), round(y, 2)], "surfaceUN": [round(u, 2), round(n, 2)],
+                  "distanceToWallM": round(distance, 2)})
+    if n < -acc:
+        entry["status"] = "behind-wall"      # inside the building or the wrong wall: check the surface tag
+    elif distance > FAR_FROM_WALL_M + acc:
+        entry["status"] = "far-from-wall"
+    elif n <= acc:
+        entry["status"] = "within-gps-error-of-wall"
+    else:
+        entry["status"] = "outside-wall"
+    if location.get("trueHeadingDeg") is not None:
+        # compass bearing from the camera toward the wall (= opposite of its outward normal)
+        facing = (np.degrees(np.arctan2(-f["normal"][0], -f["normal"][1])) + 360) % 360
+        diff = (location["trueHeadingDeg"] - facing + 540) % 360 - 180
+        entry["headingVsWallDeg"] = round(float(diff), 1)
+    return entry
 
 
 def _corner_consensus(manual, alignments, texture_size, ppm, height_m, layer_for) -> dict:

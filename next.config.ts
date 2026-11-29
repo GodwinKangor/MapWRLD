@@ -5,6 +5,11 @@ const nextConfig: NextConfig = {
   // public/ automatically, so trace it into the function explicitly.
   outputFileTracingIncludes: {
     "/api/buildings": ["./public/models/dartmouth-energy-twin/reports/osm-campus-names.json"],
+    // field capture: surface registries and elevation sheets (reference photos per wall) are read from disk
+    "/api/field/**": [
+      "./data/field-surfaces/*.surfaces.json",
+      "./public/models/dartmouth-energy-twin/renders/buildings/*/references/elevation-sheets/orthographic-elevations.json",
+    ],
   },
   async redirects() {
     // the standalone scene was previewed here before it replaced the Cesium view
