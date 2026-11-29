@@ -1,0 +1,770 @@
+{
+  "schema": "mwrld.surfaces/v1",
+  "buildingId": "sanborn-house-262950521",
+  "osmId": "way/262950521",
+  "displayName": "Sanborn House",
+  "frame": {
+    "name": "campus",
+    "axes": "x east, y north, z up (metres); GLB/Three.js uses (x, z, -y)",
+    "zOrigin": "building base (Blender mwrld_source_min_z), not terrain elevation",
+    "georeference": {
+      "originLongitude": -72.28761824817417,
+      "originLatitude": 43.70342049977081,
+      "longitudePerMeter": 1.2437812605066111e-05,
+      "latitudePerMeter": 9.00900885562946e-06
+    }
+  },
+  "sources": {
+    "osm": {
+      "file": "data/field-surfaces/osm/way-262950521.json",
+      "timestamp": "2026-11-29T06:13:48Z",
+      "license": "\u00a9 OpenStreetMap contributors (ODbL)"
+    },
+    "blend": "dartmouth-energy-twin.blend",
+    "heightM": {
+      "value": 11.36,
+      "from": "mwrld_wall_height_m"
+    }
+  },
+  "surfaces": [
+    {
+      "surfaceId": "osm:way/262950521/wall/2685963792-2685963791",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        2685963792,
+        2685963791
+      ],
+      "facing": "south",
+      "frame": {
+        "origin": [
+          -140.68806802268745,
+          138.12842779174827,
+          0.0
+        ],
+        "uAxis": [
+          0.9998421252958429,
+          0.017768637648729407,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.017768637648729407,
+          -0.9998421252958429,
+          0.0
+        ]
+      },
+      "widthM": 31.8595,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          31.859505558902793,
+          0.0
+        ],
+        "top-right": [
+          31.859505558902793,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "south-01"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_2685963792-2685963791"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/2685963791-3001689683",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        2685963791,
+        3001689683
+      ],
+      "facing": "east",
+      "frame": {
+        "origin": [
+          -108.83359227379935,
+          138.6945278016921,
+          0.0
+        ],
+        "uAxis": [
+          -0.018045006873436898,
+          0.9998371756075775,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.9998371756075775,
+          0.018045006873436898,
+          0.0
+        ]
+      },
+      "widthM": 13.3666,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          13.366576632264165,
+          0.0
+        ],
+        "top-right": [
+          13.366576632264165,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "east-01"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_2685963791-3001689683"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/3001689683-3001689682",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        3001689683,
+        3001689682
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          -109.07479224100288,
+          152.05892802923734,
+          0.0
+        ],
+        "uAxis": [
+          -0.9998874216167524,
+          -0.015004802318017985,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.015004802318017985,
+          0.9998874216167524,
+          0.0
+        ]
+      },
+      "widthM": 1.4795,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          1.4795263654192627,
+          0.0
+        ],
+        "top-right": [
+          1.4795263654192627,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "east-02"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_3001689683-3001689682"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/3001689682-3001689681",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        3001689682,
+        3001689681
+      ],
+      "facing": "east",
+      "frame": {
+        "origin": [
+          -110.55415204373595,
+          152.03672802859992,
+          0.0
+        ],
+        "uAxis": [
+          -0.017850217183381555,
+          0.999840672180576,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.999840672180576,
+          0.017850217183381555,
+          0.0
+        ]
+      },
+      "widthM": 9.4587,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          9.45870719630164,
+          0.0
+        ],
+        "top-right": [
+          9.45870719630164,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "east-03"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_3001689682-3001689681"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/3001689681-2685963790",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        3001689681,
+        2685963790
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          -110.72299202146395,
+          161.4939281897094,
+          0.0
+        ],
+        "uAxis": [
+          -0.9998455991841878,
+          -0.017572074209173776,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.017572074209173776,
+          0.9998455991841878,
+          0.0
+        ]
+      },
+      "widthM": 5.6852,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          5.685157033919982,
+          0.0
+        ],
+        "top-right": [
+          5.685157033919982,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "north-05"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_3001689681-2685963790"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/2685963790-3001689680",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        2685963790,
+        3001689680
+      ],
+      "facing": "west",
+      "frame": {
+        "origin": [
+          -116.40727126249988,
+          161.39402818841856,
+          0.0
+        ],
+        "uAxis": [
+          0.017547003673940537,
+          -0.9998460394791124,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.9998460394791124,
+          -0.017547003673940537,
+          0.0
+        ]
+      },
+      "widthM": 10.0804,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          10.080352148125518,
+          0.0
+        ],
+        "top-right": [
+          10.080352148125518,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "north-04"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_2685963790-3001689680"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/3001689680-2685963789",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        3001689680,
+        2685963789
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          -116.2303912863221,
+          151.3152280165605,
+          0.0
+        ],
+        "uAxis": [
+          -0.9998413656472827,
+          -0.0178113318024495,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.0178113318024495,
+          0.9998413656472827,
+          0.0
+        ]
+      },
+      "widthM": 8.7248,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          8.724782885855564,
+          0.0
+        ],
+        "top-right": [
+          8.724782885855564,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "north-03"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_3001689680-2685963789"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/2685963789-2685963788",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        2685963789,
+        2685963788
+      ],
+      "facing": "east",
+      "frame": {
+        "origin": [
+          -124.95379012189197,
+          151.1598280136762,
+          0.0
+        ],
+        "uAxis": [
+          -0.017787604693340522,
+          0.9998417880441252,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.9998417880441252,
+          0.017787604693340522,
+          0.0
+        ]
+      },
+      "widthM": 9.492,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          9.492001910252947,
+          0.0
+        ],
+        "top-right": [
+          9.492001910252947,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "north-02"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_2685963789-2685963788"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/2685963788-2685963787",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        2685963788,
+        2685963787
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          -125.12263009961998,
+          160.65032817574175,
+          0.0
+        ],
+        "uAxis": [
+          -0.9998365356048466,
+          -0.0180804333382257,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.0180804333382257,
+          0.9998365356048466,
+          0.0
+        ]
+      },
+      "widthM": 15.962,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          15.96200708979131,
+          0.0
+        ],
+        "top-right": [
+          15.96200708979131,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "north-01"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_2685963788-2685963787"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/wall/2685963787-2685963792",
+      "kind": "wall",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "nodeChain": [
+        2685963787,
+        2685963792
+      ],
+      "facing": "west",
+      "frame": {
+        "origin": [
+          -141.08202796957693,
+          160.3617281706105,
+          0.0
+        ],
+        "uAxis": [
+          0.01771658313337473,
+          -0.9998430490242347,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.9998430490242347,
+          -0.01771658313337473,
+          0.0
+        ]
+      },
+      "widthM": 22.2368,
+      "heightM": 11.36,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          22.236790464823567,
+          0.0
+        ],
+        "top-right": [
+          22.236790464823567,
+          11.36
+        ],
+        "top-left": [
+          0.0,
+          11.36
+        ]
+      },
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "panelIds": [
+          "west-01"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_262950521_wall_2685963787-2685963792"
+      }
+    },
+    {
+      "surfaceId": "osm:way/262950521/roof/main",
+      "kind": "roof",
+      "buildingId": "sanborn-house-262950521",
+      "osmId": "way/262950521",
+      "roofType": "footprint-hip",
+      "frame": {
+        "origin": [
+          -141.08202796957693,
+          138.12842779174827,
+          11.36
+        ],
+        "uAxis": [
+          1,
+          0,
+          0
+        ],
+        "vAxis": [
+          0,
+          1,
+          0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "widthM": 32.2484,
+      "heightM": 23.3655,
+      "footprint": [
+        [
+          -141.082,
+          160.3617
+        ],
+        [
+          -125.1226,
+          160.6503
+        ],
+        [
+          -124.9538,
+          151.1598
+        ],
+        [
+          -116.2304,
+          151.3152
+        ],
+        [
+          -116.4073,
+          161.394
+        ],
+        [
+          -110.723,
+          161.4939
+        ],
+        [
+          -110.5542,
+          152.0367
+        ],
+        [
+          -109.0748,
+          152.0589
+        ],
+        [
+          -108.8336,
+          138.6945
+        ],
+        [
+          -140.6881,
+          138.1284
+        ]
+      ],
+      "note": "Horizontal plane at eave height over the footprint bounding box; pitched roof planes are not yet separate surfaces.",
+      "blender": {
+        "object": "building__sanborn-house__way_262950521",
+        "mappingStatus": "approximate"
+      }
+    }
+  ],
+  "digest": "ee833fde70702e49"
+}

@@ -1,0 +1,101 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-29T06:13:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2685963787,
+  "lat": 43.7048652,
+  "lon": -72.2893730
+},
+{
+  "type": "node",
+  "id": 2685963788,
+  "lat": 43.7048678,
+  "lon": -72.2891745
+},
+{
+  "type": "node",
+  "id": 2685963789,
+  "lat": 43.7047823,
+  "lon": -72.2891724
+},
+{
+  "type": "node",
+  "id": 2685963790,
+  "lat": 43.7048745,
+  "lon": -72.2890661
+},
+{
+  "type": "node",
+  "id": 2685963791,
+  "lat": 43.7046700,
+  "lon": -72.2889719
+},
+{
+  "type": "node",
+  "id": 2685963792,
+  "lat": 43.7046649,
+  "lon": -72.2893681
+},
+{
+  "type": "node",
+  "id": 3001689680,
+  "lat": 43.7047837,
+  "lon": -72.2890639
+},
+{
+  "type": "node",
+  "id": 3001689681,
+  "lat": 43.7048754,
+  "lon": -72.2889954
+},
+{
+  "type": "node",
+  "id": 3001689682,
+  "lat": 43.7047902,
+  "lon": -72.2889933
+},
+{
+  "type": "node",
+  "id": 3001689683,
+  "lat": 43.7047904,
+  "lon": -72.2889749
+},
+{
+  "type": "way",
+  "id": 262950521,
+  "nodes": [
+    2685963787,
+    2685963788,
+    2685963789,
+    3001689680,
+    2685963790,
+    3001689681,
+    3001689682,
+    3001689683,
+    2685963791,
+    2685963792,
+    2685963787
+  ],
+  "tags": {
+    "addr:city": "Hanover",
+    "addr:housenumber": "19",
+    "addr:postcode": "03755",
+    "addr:state": "NH",
+    "addr:street": "North Main Street",
+    "building": "university",
+    "ele": "164",
+    "gnis:feature_id": "1916807",
+    "name": "Sanborn House",
+    "source": "USGS Geonames"
+  }
+}
+
+  ]
+}

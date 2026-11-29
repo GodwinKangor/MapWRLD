@@ -1,0 +1,58 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-29T05:47:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 619030713,
+  "lat": 43.7041937,
+  "lon": -72.2872045
+},
+{
+  "type": "node",
+  "id": 619030714,
+  "lat": 43.7041937,
+  "lon": -72.2869184
+},
+{
+  "type": "node",
+  "id": 619030715,
+  "lat": 43.7040376,
+  "lon": -72.2869184
+},
+{
+  "type": "node",
+  "id": 619030716,
+  "lat": 43.7040376,
+  "lon": -72.2872045
+},
+{
+  "type": "way",
+  "id": 48784528,
+  "nodes": [
+    619030713,
+    619030714,
+    619030715,
+    619030716,
+    619030713
+  ],
+  "tags": {
+    "addr:city": "Hanover",
+    "addr:housenumber": "27",
+    "addr:postcode": "03755",
+    "addr:state": "NH",
+    "addr:street": "College Street",
+    "building": "university",
+    "check_date": "2025-09-03",
+    "name": "Wentworth Hall",
+    "office": "educational_institution"
+  }
+}
+
+  ]
+}
