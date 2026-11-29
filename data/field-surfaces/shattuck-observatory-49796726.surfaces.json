@@ -1,0 +1,1022 @@
+{
+  "schema": "mwrld.surfaces/v1",
+  "buildingId": "shattuck-observatory-49796726",
+  "osmId": "way/49796726",
+  "displayName": "Shattuck Observatory",
+  "frame": {
+    "name": "campus",
+    "axes": "x east, y north, z up (metres); GLB/Three.js uses (x, z, -y)",
+    "zOrigin": "building base (Blender mwrld_source_min_z), not terrain elevation",
+    "georeference": {
+      "originLongitude": -72.28761824817417,
+      "originLatitude": 43.70342049977081,
+      "longitudePerMeter": 1.2437812605066111e-05,
+      "latitudePerMeter": 9.00900885562946e-06
+    }
+  },
+  "sources": {
+    "osm": {
+      "file": "data/field-surfaces/osm/way-49796726.json",
+      "timestamp": null,
+      "license": "\u00a9 OpenStreetMap contributors (ODbL)"
+    },
+    "blend": "dartmouth-energy-twin.blend",
+    "heightM": {
+      "value": 20.0,
+      "from": "mwrld_wall_height_m"
+    }
+  },
+  "surfaces": [
+    {
+      "surfaceId": "osm:way/49796726/wall/632692779-632692775",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692779,
+        632692775
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          163.92337132783018,
+          191.7303287044949,
+          0.0
+        ],
+        "uAxis": [
+          -0.9999555376028049,
+          -0.009429889579697124,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.009429889579697124,
+          0.9999555376028049,
+          0.0
+        ]
+      },
+      "widthM": 5.8855,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          5.885540900105291,
+          0.0
+        ],
+        "top-right": [
+          5.885540900105291,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692779-632692775"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692775-632692773",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692775,
+        632692773
+      ],
+      "facing": "west",
+      "frame": {
+        "origin": [
+          158.0380921129821,
+          191.6748287036901,
+          0.0
+        ],
+        "uAxis": [
+          0.009034860628171671,
+          -0.999959184813775,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.999959184813775,
+          -0.009034860628171671,
+          0.0
+        ]
+      },
+      "widthM": 5.3393,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          5.339318016243777,
+          0.0
+        ],
+        "top-right": [
+          5.339318016243777,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692775-632692773"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692773-632692783",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692773,
+        632692783
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          158.08633210710835,
+          186.33572861270548,
+          0.0
+        ],
+        "uAxis": [
+          -0.9568822726292571,
+          -0.290476016786013,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.290476016786013,
+          0.9568822726292571,
+          0.0
+        ]
+      },
+      "widthM": 2.7896,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          2.7895590925745446,
+          0.0
+        ],
+        "top-right": [
+          2.7895590925745446,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692773-632692783"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692783-632692788",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692783,
+        632692788
+      ],
+      "facing": "northwest",
+      "frame": {
+        "origin": [
+          155.417052462972,
+          185.52542859890522,
+          0.0
+        ],
+        "uAxis": [
+          -0.593623109109875,
+          -0.8047431915404599,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.8047431915404599,
+          0.593623109109875,
+          0.0
+        ]
+      },
+      "widthM": 2.2483,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          2.248294921500203,
+          0.0
+        ],
+        "top-right": [
+          2.248294921500203,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692783-632692788"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692788-632692786",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692788,
+        632692786
+      ],
+      "facing": "west",
+      "frame": {
+        "origin": [
+          154.08241264147512,
+          183.71612856825294,
+          0.0
+        ],
+        "uAxis": [
+          0.05447062553842273,
+          -0.9985153734186836,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.9985153734186836,
+          -0.05447062553842273,
+          0.0
+        ]
+      },
+      "widthM": 2.6568,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          2.656844467327232,
+          0.0
+        ],
+        "top-right": [
+          2.656844467327232,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692788-632692786"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692786-632692784",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692786,
+        632692784
+      ],
+      "facing": "southwest",
+      "frame": {
+        "origin": [
+          154.22713262156873,
+          181.06322852284433,
+          0.0
+        ],
+        "uAxis": [
+          0.5737359275266636,
+          -0.8190403442231152,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.8190403442231152,
+          -0.5737359275266636,
+          0.0
+        ]
+      },
+      "widthM": 2.06,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          2.0599718202213615,
+          0.0
+        ],
+        "top-right": [
+          2.0599718202213615,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692786-632692784"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692784-632692776",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692784,
+        632692776
+      ],
+      "facing": "south",
+      "frame": {
+        "origin": [
+          155.40901246452222,
+          179.3760284941203,
+          0.0
+        ],
+        "uAxis": [
+          0.9999484780105832,
+          0.01015092726397079,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.01015092726397079,
+          -0.9999484780105832,
+          0.0
+        ]
+      },
+      "widthM": 3.2805,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          3.280488579035365,
+          0.0
+        ],
+        "top-right": [
+          3.280488579035365,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692784-632692776"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692776-632692777",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692776,
+        632692777
+      ],
+      "facing": "west",
+      "frame": {
+        "origin": [
+          158.68933202625973,
+          179.40932849507638,
+          0.0
+        ],
+        "uAxis": [
+          0.009110618395607614,
+          -0.9999584974549941,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.9999584974549941,
+          -0.009110618395607614,
+          0.0
+        ]
+      },
+      "widthM": 5.2949,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          5.29491984314763,
+          0.0
+        ],
+        "top-right": [
+          5.29491984314763,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692776-632692777"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692777-632692771",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692777,
+        632692771
+      ],
+      "facing": "south",
+      "frame": {
+        "origin": [
+          158.73757202038598,
+          174.11462840457784,
+          0.0
+        ],
+        "uAxis": [
+          0.9999738771682604,
+          0.007228068972886872,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.007228068972886872,
+          -0.9999738771682604,
+          0.0
+        ]
+      },
+      "widthM": 4.607,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          4.607039733708428,
+          0.0
+        ],
+        "top-right": [
+          4.607039733708428,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692777-632692771"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692771-632692781",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692771,
+        632692781
+      ],
+      "facing": "east",
+      "frame": {
+        "origin": [
+          163.34449140517063,
+          174.14792840553392,
+          0.0
+        ],
+        "uAxis": [
+          -0.00878695627751901,
+          0.9999613939544751,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.9999613939544751,
+          0.00878695627751901,
+          0.0
+        ]
+      },
+      "widthM": 6.4049,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          6.404947378650156,
+          0.0
+        ],
+        "top-right": [
+          6.404947378650156,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692771-632692781"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692781-632692774",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692781,
+        632692774
+      ],
+      "facing": "south",
+      "frame": {
+        "origin": [
+          163.28821141259462,
+          180.552628514494,
+          0.0
+        ],
+        "uAxis": [
+          0.9999484780116494,
+          0.010150927158926891,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.010150927158926891,
+          -0.9999484780116494,
+          0.0
+        ]
+      },
+      "widthM": 7.6545,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          7.654473352597819,
+          0.0
+        ],
+        "top-right": [
+          7.654473352597819,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692781-632692774"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692774-632692772",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692774,
+        632692772
+      ],
+      "facing": "east",
+      "frame": {
+        "origin": [
+          170.94229039150554,
+          180.63032851593616,
+          0.0
+        ],
+        "uAxis": [
+          -0.04294222812415263,
+          0.9990775570713883,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.9990775570713883,
+          0.04294222812415263,
+          0.0
+        ]
+      },
+      "widthM": 5.0552,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          5.05516318538671,
+          0.0
+        ],
+        "top-right": [
+          5.05516318538671,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692774-632692772"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692772-632692778",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692772,
+        632692778
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          170.72521042079384,
+          185.68082860178953,
+          0.0
+        ],
+        "uAxis": [
+          -0.9997651573245089,
+          -0.021670952907060472,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.021670952907060472,
+          0.9997651573245089,
+          0.0
+        ]
+      },
+      "widthM": 6.6587,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          6.658682854624323,
+          0.0
+        ],
+        "top-right": [
+          6.658682854624323,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692772-632692778"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/wall/632692778-632692779",
+      "kind": "wall",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "nodeChain": [
+        632692778,
+        632692779
+      ],
+      "facing": "east",
+      "frame": {
+        "origin": [
+          164.06809130906635,
+          185.5365285992239,
+          0.0
+        ],
+        "uAxis": [
+          -0.02335892197679821,
+          0.9997271431566125,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.9997271431566125,
+          0.02335892197679821,
+          0.0
+        ]
+      },
+      "widthM": 6.1955,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          6.195490587275862,
+          0.0
+        ],
+        "top-right": [
+          6.195490587275862,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_49796726_wall_632692778-632692779"
+      }
+    },
+    {
+      "surfaceId": "osm:way/49796726/roof/main",
+      "kind": "roof",
+      "buildingId": "shattuck-observatory-49796726",
+      "osmId": "way/49796726",
+      "roofType": "unknown",
+      "frame": {
+        "origin": [
+          154.08241264147512,
+          174.11462840457784,
+          20.0
+        ],
+        "uAxis": [
+          1,
+          0,
+          0
+        ],
+        "vAxis": [
+          0,
+          1,
+          0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "widthM": 16.8599,
+      "heightM": 17.6157,
+      "footprint": [
+        [
+          164.0681,
+          185.5365
+        ],
+        [
+          170.7252,
+          185.6808
+        ],
+        [
+          170.9423,
+          180.6303
+        ],
+        [
+          163.2882,
+          180.5526
+        ],
+        [
+          163.3445,
+          174.1479
+        ],
+        [
+          158.7376,
+          174.1146
+        ],
+        [
+          158.6893,
+          179.4093
+        ],
+        [
+          155.409,
+          179.376
+        ],
+        [
+          154.2271,
+          181.0632
+        ],
+        [
+          154.0824,
+          183.7161
+        ],
+        [
+          155.4171,
+          185.5254
+        ],
+        [
+          158.0863,
+          186.3357
+        ],
+        [
+          158.0381,
+          191.6748
+        ],
+        [
+          163.9234,
+          191.7303
+        ]
+      ],
+      "note": "Horizontal plane at eave height over the footprint bounding box; pitched roof planes are not yet separate surfaces.",
+      "blender": {
+        "object": "building__shattuck-observatory__way_49796726",
+        "mappingStatus": "approximate"
+      }
+    }
+  ],
+  "digest": "19c1744478f01b95"
+}

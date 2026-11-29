@@ -3,3 +3,22 @@ node_modules
 .env.local
 .DS_Store
 npm-debug.log*
+public/reference-atlas/images/
+public/reference-atlas/guides/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+*.log
+dartmouth_energy_scrape.zip
+*.blend1
+*.bad-edits-*.blend
+*.before-download-blend-*.blend
+public/models/dartmouth-energy-twin/renders/parts-manifest.partial.json
+.vercel
+.env*
+!.env.example
+
+# field-capture local store (dev/demo): tokens hashes, photos, results
+.field-data/
+field-worker/.worker-data/
+field-worker/.env

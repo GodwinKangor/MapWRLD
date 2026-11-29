@@ -1,0 +1,750 @@
+{
+  "schema": "mwrld.surfaces/v1",
+  "buildingId": "south-fayerweather-hall-298417216",
+  "osmId": "way/298417216",
+  "displayName": "South Fayerweather Hall",
+  "frame": {
+    "name": "campus",
+    "axes": "x east, y north, z up (metres); GLB/Three.js uses (x, z, -y)",
+    "zOrigin": "building base (Blender mwrld_source_min_z), not terrain elevation",
+    "georeference": {
+      "originLongitude": -72.28761824817417,
+      "originLatitude": 43.70342049977081,
+      "longitudePerMeter": 1.2437812605066111e-05,
+      "latitudePerMeter": 9.00900885562946e-06
+    }
+  },
+  "sources": {
+    "osm": {
+      "file": "data/field-surfaces/osm/way-298417216.json",
+      "timestamp": null,
+      "license": "\u00a9 OpenStreetMap contributors (ODbL)"
+    },
+    "blend": "dartmouth-energy-twin.blend",
+    "heightM": {
+      "value": 20.0,
+      "from": "mwrld_wall_height_m"
+    }
+  },
+  "surfaces": [
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205825-3023205820",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205825,
+        3023205820
+      ],
+      "facing": "west",
+      "frame": {
+        "origin": [
+          93.02666078865062,
+          17.28272573468594,
+          0.0
+        ],
+        "uAxis": [
+          0.01810513725519044,
+          -0.9998360885690067,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.9998360885690067,
+          -0.01810513725519044,
+          0.0
+        ]
+      },
+      "widthM": 10.6577,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          10.657747107911478,
+          0.0
+        ],
+        "top-right": [
+          10.657747107911478,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205825-3023205820"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205820-3023205819",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205820,
+        3023205819
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          93.21962076287046,
+          6.626725553354084,
+          0.0
+        ],
+        "uAxis": [
+          -0.999830050612506,
+          -0.01843556053375709,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.01843556053375709,
+          0.999830050612506,
+          0.0
+        ]
+      },
+      "widthM": 4.8168,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          4.816777965511499,
+          0.0
+        ],
+        "top-right": [
+          4.816777965511499,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205820-3023205819"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205819-3023205818",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205819,
+        3023205818
+      ],
+      "facing": "west",
+      "frame": {
+        "origin": [
+          88.4036614058239,
+          6.537925551593229,
+          0.0
+        ],
+        "uAxis": [
+          0.018798085095079995,
+          -0.9998233003870025,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.9998233003870025,
+          -0.018798085095079995,
+          0.0
+        ]
+      },
+      "widthM": 17.1081,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          17.108123289542373,
+          0.0
+        ],
+        "top-right": [
+          17.108123289542373,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205819-3023205818"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205818-3023205821",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205818,
+        3023205821
+      ],
+      "facing": "south",
+      "frame": {
+        "origin": [
+          88.72526136323783,
+          -10.56717473918477,
+          0.0
+        ],
+        "uAxis": [
+          0.9998292804841785,
+          0.018477280278493952,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.018477280278493952,
+          -0.9998292804841785,
+          0.0
+        ]
+      },
+      "widthM": 10.2125,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          10.21254211699822,
+          0.0
+        ],
+        "top-right": [
+          10.21254211699822,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205818-3023205821"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205821-3023205822",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205821,
+        3023205822
+      ],
+      "facing": "southwest",
+      "frame": {
+        "origin": [
+          98.93605999999053,
+          -10.37847473613307,
+          0.0
+        ],
+        "uAxis": [
+          0.8620728575865396,
+          -0.5067843606629724,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.5067843606629724,
+          -0.8620728575865396,
+          0.0
+        ]
+      },
+      "widthM": 1.4456,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          1.4455852808869922,
+          0.0
+        ],
+        "top-right": [
+          1.4455852808869922,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205821-3023205822"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205822-3023205823",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205822,
+        3023205823
+      ],
+      "facing": "south",
+      "frame": {
+        "origin": [
+          100.18225983396982,
+          -11.111074748491188,
+          0.0
+        ],
+        "uAxis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "widthM": 3.8753,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          3.875279483581693,
+          0.0
+        ],
+        "top-right": [
+          3.875279483581693,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205822-3023205823"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205823-3023205824",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205823,
+        3023205824
+      ],
+      "facing": "southeast",
+      "frame": {
+        "origin": [
+          104.05753931755152,
+          -11.111074748491188,
+          0.0
+        ],
+        "uAxis": [
+          0.8870589662544023,
+          0.4616561386873039,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.4616561386873039,
+          -0.8870589662544023,
+          0.0
+        ]
+      },
+      "widthM": 1.7312,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          1.7311586406152204,
+          0.0
+        ],
+        "top-right": [
+          1.7311586406152204,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205823-3023205824"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205824-3023205817",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205824,
+        3023205817
+      ],
+      "facing": "south",
+      "frame": {
+        "origin": [
+          105.59317911171803,
+          -10.311874735009603,
+          0.0
+        ],
+        "uAxis": [
+          0.9998130519451491,
+          0.019335489653138575,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.019335489653138575,
+          -0.9998130519451491,
+          0.0
+        ]
+      },
+      "widthM": 10.3333,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          10.333330417518717,
+          0.0
+        ],
+        "top-right": [
+          10.333330417518717,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205824-3023205817"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205817-3023205826",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205817,
+        3023205826
+      ],
+      "facing": "east",
+      "frame": {
+        "origin": [
+          115.92457773321506,
+          -10.112074731639208,
+          0.0
+        ],
+        "uAxis": [
+          -0.01850252062616335,
+          0.9998288137128668,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.9998288137128668,
+          0.01850252062616335,
+          0.0
+        ]
+      },
+      "widthM": 27.8103,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          27.810261208745164,
+          0.0
+        ],
+        "top-right": [
+          27.810261208745164,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205817-3023205826"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/wall/3023205826-3023205825",
+      "kind": "wall",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "nodeChain": [
+        3023205826,
+        3023205825
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          115.41001780158126,
+          17.693425741745425,
+          0.0
+        ],
+        "uAxis": [
+          -0.9998317096012851,
+          -0.018345366602262925,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -0.018345366602262925,
+          0.9998317096012851,
+          0.0
+        ]
+      },
+      "widthM": 22.3871,
+      "heightM": 20.0,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          22.38712455104742,
+          0.0
+        ],
+        "top-right": [
+          22.38712455104742,
+          20.0
+        ],
+        "top-left": [
+          0.0,
+          20.0
+        ]
+      },
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "panelIds": [],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "none-matched",
+        "mappingStatus": "needs-review",
+        "facadeObject": "mwrld_facade__way_298417216_wall_3023205826-3023205825"
+      }
+    },
+    {
+      "surfaceId": "osm:way/298417216/roof/main",
+      "kind": "roof",
+      "buildingId": "south-fayerweather-hall-298417216",
+      "osmId": "way/298417216",
+      "roofType": "unknown",
+      "frame": {
+        "origin": [
+          88.4036614058239,
+          -11.111074748491188,
+          20.0
+        ],
+        "uAxis": [
+          1,
+          0,
+          0
+        ],
+        "vAxis": [
+          0,
+          1,
+          0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "widthM": 27.5209,
+      "heightM": 28.8045,
+      "footprint": [
+        [
+          115.41,
+          17.6934
+        ],
+        [
+          115.9246,
+          -10.1121
+        ],
+        [
+          105.5932,
+          -10.3119
+        ],
+        [
+          104.0575,
+          -11.1111
+        ],
+        [
+          100.1823,
+          -11.1111
+        ],
+        [
+          98.9361,
+          -10.3785
+        ],
+        [
+          88.7253,
+          -10.5672
+        ],
+        [
+          88.4037,
+          6.5379
+        ],
+        [
+          93.2196,
+          6.6267
+        ],
+        [
+          93.0267,
+          17.2827
+        ]
+      ],
+      "note": "Horizontal plane at eave height over the footprint bounding box; pitched roof planes are not yet separate surfaces.",
+      "blender": {
+        "object": "building__south-fayerweather-hall__way_298417216",
+        "mappingStatus": "approximate"
+      }
+    }
+  ],
+  "digest": "3dea6b89398f8395"
+}

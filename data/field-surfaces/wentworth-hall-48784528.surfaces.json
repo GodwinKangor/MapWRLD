@@ -1,0 +1,350 @@
+{
+  "schema": "mwrld.surfaces/v1",
+  "buildingId": "wentworth-hall-48784528",
+  "osmId": "way/48784528",
+  "displayName": "Wentworth Hall",
+  "frame": {
+    "name": "campus",
+    "axes": "x east, y north, z up (metres); GLB/Three.js uses (x, z, -y)",
+    "zOrigin": "building base (Blender mwrld_source_min_z), not terrain elevation",
+    "georeference": {
+      "originLongitude": -72.28761824817417,
+      "originLatitude": 43.70342049977081,
+      "longitudePerMeter": 1.2437812605066111e-05,
+      "latitudePerMeter": 9.00900885562946e-06
+    }
+  },
+  "sources": {
+    "osm": {
+      "file": "data/field-surfaces/osm/way-48784528.json",
+      "timestamp": "2026-11-29T05:47:17Z",
+      "license": "\u00a9 OpenStreetMap contributors (ODbL)"
+    },
+    "blend": "dartmouth-energy-twin.blend",
+    "heightM": {
+      "value": 10.11,
+      "from": "mwrld_wall_height_m"
+    }
+  },
+  "surfaces": [
+    {
+      "surfaceId": "osm:way/48784528/wall/619030716-619030715",
+      "kind": "wall",
+      "buildingId": "wentworth-hall-48784528",
+      "osmId": "way/48784528",
+      "nodeChain": [
+        619030716,
+        619030715
+      ],
+      "facing": "south",
+      "frame": {
+        "origin": [
+          33.26534876393165,
+          68.4981266065178,
+          0.0
+        ],
+        "uAxis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "widthM": 23.0024,
+      "heightM": 10.11,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          23.002436930124134,
+          0.0
+        ],
+        "top-right": [
+          23.002436930124134,
+          10.11
+        ],
+        "top-left": [
+          0.0,
+          10.11
+        ]
+      },
+      "blender": {
+        "object": "building__wentworth-hall__way_48784528",
+        "panelIds": [
+          "south-01"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_48784528_wall_619030716-619030715"
+      }
+    },
+    {
+      "surfaceId": "osm:way/48784528/wall/619030715-619030714",
+      "kind": "wall",
+      "buildingId": "wentworth-hall-48784528",
+      "osmId": "way/48784528",
+      "nodeChain": [
+        619030715,
+        619030714
+      ],
+      "facing": "east",
+      "frame": {
+        "origin": [
+          56.26778569405578,
+          68.4981266065178,
+          0.0
+        ],
+        "uAxis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "widthM": 17.3271,
+      "heightM": 10.11,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          17.32710029478578,
+          0.0
+        ],
+        "top-right": [
+          17.32710029478578,
+          10.11
+        ],
+        "top-left": [
+          0.0,
+          10.11
+        ]
+      },
+      "blender": {
+        "object": "building__wentworth-hall__way_48784528",
+        "panelIds": [
+          "east-01"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_48784528_wall_619030715-619030714"
+      }
+    },
+    {
+      "surfaceId": "osm:way/48784528/wall/619030714-619030713",
+      "kind": "wall",
+      "buildingId": "wentworth-hall-48784528",
+      "osmId": "way/48784528",
+      "nodeChain": [
+        619030714,
+        619030713
+      ],
+      "facing": "north",
+      "frame": {
+        "origin": [
+          56.26778569405578,
+          85.82522690130358,
+          0.0
+        ],
+        "uAxis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "widthM": 23.0024,
+      "heightM": 10.11,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          23.002436930124134,
+          0.0
+        ],
+        "top-right": [
+          23.002436930124134,
+          10.11
+        ],
+        "top-left": [
+          0.0,
+          10.11
+        ]
+      },
+      "blender": {
+        "object": "building__wentworth-hall__way_48784528",
+        "panelIds": [
+          "north-01"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_48784528_wall_619030714-619030713"
+      }
+    },
+    {
+      "surfaceId": "osm:way/48784528/wall/619030713-619030716",
+      "kind": "wall",
+      "buildingId": "wentworth-hall-48784528",
+      "osmId": "way/48784528",
+      "nodeChain": [
+        619030713,
+        619030716
+      ],
+      "facing": "west",
+      "frame": {
+        "origin": [
+          33.26534876393165,
+          85.82522690130358,
+          0.0
+        ],
+        "uAxis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "vAxis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normal": [
+          -1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "widthM": 17.3271,
+      "heightM": 10.11,
+      "corners": {
+        "bottom-left": [
+          0.0,
+          0.0
+        ],
+        "bottom-right": [
+          17.32710029478578,
+          0.0
+        ],
+        "top-right": [
+          17.32710029478578,
+          10.11
+        ],
+        "top-left": [
+          0.0,
+          10.11
+        ]
+      },
+      "blender": {
+        "object": "building__wentworth-hall__way_48784528",
+        "panelIds": [
+          "west-01"
+        ],
+        "cornerMatchErrorM": [
+          0.0,
+          0.0
+        ],
+        "meshNormals": "inward",
+        "mappingStatus": "matched",
+        "facadeObject": "mwrld_facade__way_48784528_wall_619030713-619030716"
+      }
+    },
+    {
+      "surfaceId": "osm:way/48784528/roof/main",
+      "kind": "roof",
+      "buildingId": "wentworth-hall-48784528",
+      "osmId": "way/48784528",
+      "roofType": "gable",
+      "frame": {
+        "origin": [
+          33.26534876393165,
+          68.4981266065178,
+          10.11
+        ],
+        "uAxis": [
+          1,
+          0,
+          0
+        ],
+        "vAxis": [
+          0,
+          1,
+          0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "widthM": 23.0024,
+      "heightM": 17.3271,
+      "footprint": [
+        [
+          33.2653,
+          85.8252
+        ],
+        [
+          56.2678,
+          85.8252
+        ],
+        [
+          56.2678,
+          68.4981
+        ],
+        [
+          33.2653,
+          68.4981
+        ]
+      ],
+      "note": "Horizontal plane at eave height over the footprint bounding box; pitched roof planes are not yet separate surfaces.",
+      "blender": {
+        "object": "building__wentworth-hall__way_48784528",
+        "mappingStatus": "approximate"
+      }
+    }
+  ],
+  "digest": "ef656ee71dcd7323"
+}

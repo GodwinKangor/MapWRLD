@@ -1,0 +1,351 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		A1000000000000000000C001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2E46C432E7ADFBFCD7AA4B9C;
+			remoteInfo = MapWRLDCapture;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		698EFBD69F4A56487E3CBE16 /* MapWRLDCapture.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MapWRLDCapture.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		78D35168A9703D82F6E939DE /* MapWRLDCaptureTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MapWRLDCaptureTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A10000000000000000000E01 /* Exceptions for "MapWRLDCapture" folder in "MapWRLDCapture" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 2E46C432E7ADFBFCD7AA4B9C /* MapWRLDCapture */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4758C94679E43B83F5FC49A3 /* MapWRLDCapture */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A10000000000000000000E01 /* Exceptions for "MapWRLDCapture" folder in "MapWRLDCapture" target */,
+			);
+			path = MapWRLDCapture;
+			sourceTree = "<group>";
+		};
+		B4F2605A6B3D7BB7D9137236 /* MapWRLDCaptureTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MapWRLDCaptureTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000F01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000F02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BB0A4BEB27B59FA06D73F39E = {
+			isa = PBXGroup;
+			children = (
+				4758C94679E43B83F5FC49A3 /* MapWRLDCapture */,
+				B4F2605A6B3D7BB7D9137236 /* MapWRLDCaptureTests */,
+				CDCC14998225A6A4898FCC6F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CDCC14998225A6A4898FCC6F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				698EFBD69F4A56487E3CBE16 /* MapWRLDCapture.app */,
+				78D35168A9703D82F6E939DE /* MapWRLDCaptureTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2E46C432E7ADFBFCD7AA4B9C /* MapWRLDCapture */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E741B9E9F85BC643B7A7518C /* Build configuration list for PBXNativeTarget "MapWRLDCapture" */;
+			buildPhases = (
+				E178DCAB017FF285ED98E90B /* Sources */,
+				A10000000000000000000F01 /* Frameworks */,
+				BCC38032E8372021B33943AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4758C94679E43B83F5FC49A3 /* MapWRLDCapture */,
+			);
+			name = MapWRLDCapture;
+			productName = MapWRLDCapture;
+			productReference = 698EFBD69F4A56487E3CBE16 /* MapWRLDCapture.app */;
+			productType = "com.apple.product-type.application";
+		};
+		12E6E8E4A56EBEA5FAF3A274 /* MapWRLDCaptureTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53FB6C2020D53755436E1CEF /* Build configuration list for PBXNativeTarget "MapWRLDCaptureTests" */;
+			buildPhases = (
+				A2AF9B32ED586C0C450DA4DE /* Sources */,
+				A10000000000000000000F02 /* Frameworks */,
+				3CCCD1127C0A216B3A7DDFD3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A10000000000000000000D01 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B4F2605A6B3D7BB7D9137236 /* MapWRLDCaptureTests */,
+			);
+			name = MapWRLDCaptureTests;
+			productName = MapWRLDCaptureTests;
+			productReference = 78D35168A9703D82F6E939DE /* MapWRLDCaptureTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000000000000000000000A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					2E46C432E7ADFBFCD7AA4B9C = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					12E6E8E4A56EBEA5FAF3A274 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 2E46C432E7ADFBFCD7AA4B9C;
+					};
+				};
+			};
+			buildConfigurationList = 3FFF25BC1462D5A6B40152AE /* Build configuration list for PBXProject "MapWRLDCapture" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BB0A4BEB27B59FA06D73F39E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CDCC14998225A6A4898FCC6F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2E46C432E7ADFBFCD7AA4B9C /* MapWRLDCapture */,
+				12E6E8E4A56EBEA5FAF3A274 /* MapWRLDCaptureTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BCC38032E8372021B33943AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3CCCD1127C0A216B3A7DDFD3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E178DCAB017FF285ED98E90B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2AF9B32ED586C0C450DA4DE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A10000000000000000000D01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2E46C432E7ADFBFCD7AA4B9C /* MapWRLDCapture */;
+			targetProxy = A1000000000000000000C001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000C01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A10000000000000000000C02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000C03 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W6DFPKVP8X;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MapWRLDCapture/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mapwrld.capture;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000000000000000000C04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W6DFPKVP8X;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MapWRLDCapture/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mapwrld.capture;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A10000000000000000000C05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = W6DFPKVP8X;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mapwrld.captureTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MapWRLDCapture.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MapWRLDCapture";
+			};
+			name = Debug;
+		};
+		A10000000000000000000C06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = W6DFPKVP8X;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mapwrld.captureTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MapWRLDCapture.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MapWRLDCapture";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3FFF25BC1462D5A6B40152AE /* Build configuration list for PBXProject "MapWRLDCapture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000C01 /* Debug */,
+				A10000000000000000000C02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E741B9E9F85BC643B7A7518C /* Build configuration list for PBXNativeTarget "MapWRLDCapture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000C03 /* Debug */,
+				A10000000000000000000C04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		53FB6C2020D53755436E1CEF /* Build configuration list for PBXNativeTarget "MapWRLDCaptureTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000C05 /* Debug */,
+				A10000000000000000000C06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1000000000000000000000A /* Project object */;
+}

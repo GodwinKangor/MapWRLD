@@ -1,0 +1,248 @@
+{
+  "building": "building__mcnutt-hall__way_261793901",
+  "displayName": "McNutt Hall",
+  "rulesVersion": 1,
+  "scope": "exterior-only",
+  "windowsAndDoors": {
+    "wallOpeningPlans": {
+      "south-03": {
+        "reference": "references/walls/wall-03.jpg",
+        "windows": 12,
+        "doors": 0,
+        "floors": 3,
+        "windowGridColumns": 5,
+        "windowRows": [
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "doorPositions": [],
+        "doorPositionStatus": "visually-read",
+        "countMethod": "visual-inspection",
+        "confidence": 0.65,
+        "quality": "clear",
+        "notes": "South side: brick with limestone quoined corner, basement lights in a granite base, main-floor windows with keystone lintels, upper windows; a pier interrupts the fourth bay.",
+        "visionModel": "claude-sonnet-5",
+        "extractedAt": "2026-09-21T22:13:40.617Z",
+        "reader": "manual photo reading, Claude Code session 2026-10-19",
+        "readAt": "2026-10-19T22:02:21.398Z"
+      },
+      "south-01": {
+        "reference": "references/walls/wall-02.jpg",
+        "windows": 9,
+        "doors": 1,
+        "floors": 3,
+        "windowGridColumns": 4,
+        "windowRows": [
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "doorPositions": [
+          0.15
+        ],
+        "doorPositionStatus": "visually-read",
+        "countMethod": "visual-inspection",
+        "confidence": 0.6,
+        "quality": "clear",
+        "notes": "Southwest wing: four tall windows with keystone lintels on the main floor above a canopy over the Computer Store entrance and ramp at street level; replaces the earlier vision-extracted plan.",
+        "visionModel": "claude-sonnet-5",
+        "extractedAt": "2026-09-21T22:13:58.434Z",
+        "reader": "manual photo reading, Claude Code session 2026-10-19",
+        "readAt": "2026-10-19T22:02:21.398Z"
+      },
+      "west-01": {
+        "reference": "references/walls/wall-01.jpg",
+        "windows": 14,
+        "doors": 1,
+        "floors": 3,
+        "windowGridColumns": 5,
+        "windowRows": [
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "doorPositions": [
+          0.5
+        ],
+        "doorPositionStatus": "visually-read",
+        "countMethod": "visual-inspection",
+        "confidence": 0.5,
+        "quality": "partial",
+        "notes": "West front: carved oak double doors with a lattice transom in a limestone surround over granite steps (close-up); limestone-faced pavilion with windows either side, rhythm from the side elevations.",
+        "reader": "manual photo reading, Claude Code session 2026-10-19",
+        "readAt": "2026-10-19T22:02:21.398Z"
+      },
+      "east-01": {
+        "reference": "references/walls/wall-04.jpg",
+        "windows": 13,
+        "doors": 1,
+        "floors": 3,
+        "windowGridColumns": 5,
+        "windowRows": [
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "doorPositions": [
+          0.5
+        ],
+        "doorPositionStatus": "visually-read",
+        "countMethod": "visual-inspection",
+        "confidence": 0.45,
+        "quality": "partial",
+        "notes": "East front behind a tree: limestone center with an oak entrance over steps, windows either side, basement lights; a chimney at the roof edge.",
+        "reader": "manual photo reading, Claude Code session 2026-10-19",
+        "readAt": "2026-10-19T22:02:21.398Z"
+      },
+      "east-02": {
+        "reference": "references/walls/wall-05.jpg",
+        "windows": 15,
+        "doors": 0,
+        "floors": 3,
+        "windowGridColumns": 5,
+        "windowRows": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "doorPositions": [],
+        "doorPositionStatus": "visually-read",
+        "countMethod": "visual-inspection",
+        "confidence": 0.35,
+        "quality": "partial",
+        "notes": "Northeast side across the street behind trees: basement lights and regular windows.",
+        "reader": "manual photo reading, Claude Code session 2026-10-19",
+        "readAt": "2026-10-19T22:02:21.398Z"
+      },
+      "north-03": {
+        "reference": "references/walls/wall-06.jpg",
+        "windows": 14,
+        "doors": 1,
+        "floors": 3,
+        "windowGridColumns": 5,
+        "windowRows": [
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "doorPositions": [
+          0.5
+        ],
+        "doorPositionStatus": "visually-read",
+        "countMethod": "visual-inspection",
+        "confidence": 0.45,
+        "quality": "partial",
+        "notes": "North entrance close-up: carved oak double doors in a limestone surround over granite steps; windows either side assumed from the north wing rhythm.",
+        "reader": "manual photo reading, Claude Code session 2026-10-19",
+        "readAt": "2026-10-19T22:02:21.398Z"
+      }
+    }
+  },
+  "roof": {
+    "referenceSource": "references/roof-satellite.jpg",
+    "type": "footprint-hip",
+    "heightRatio": 0.16,
+    "insetMeters": 3,
+    "overhangMeters": 0.3,
+    "notes": "Low hipped roof behind a cornice with chimneys (east view); modeled as a low footprint-following hip."
+  },
+  "heightMeters": 16.18,
+  "wallHeightMeters": 14.98,
+  "heightSource": "lidar_estimate (https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NW_HS_NH/ImageServer)"
+}
